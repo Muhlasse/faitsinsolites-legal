@@ -1,28 +1,204 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FaitsInsolites</title>
+<title>FaitsInsolites — Amazing facts, told like stories</title>
 <style>
-  body { font-family: -apple-system, Arial, sans-serif; max-width: 640px; margin: 60px auto; padding: 0 20px; color: #222; line-height: 1.6; }
-  h1 { margin-bottom: 0.2em; }
-  .subtitle { color: #666; margin-top: 0; }
-  ul { padding-left: 20px; }
-  footer { margin-top: 40px; font-size: 0.9em; color: #666; }
+  :root {
+    --bg: #0b0b10;
+    --bg-alt: #14141c;
+    --text: #f2f2f5;
+    --text-dim: #a6a6b3;
+    --accent: #ffd400;
+    --border: #26262f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header.hero {
+    padding: 90px 0 60px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #16161d;
+    font-weight: 800;
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  h1 { font-size: 2.4rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .tagline { color: var(--text-dim); font-size: 1.15rem; max-width: 520px; margin: 0 auto; }
+
+  section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+  h2 { font-size: 1.5rem; margin-bottom: 18px; }
+  p { color: var(--text-dim); }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+  }
+  .step {
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .step .num {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+  }
+  .step h3 { margin: 0 0 6px; font-size: 1rem; }
+  .step p { margin: 0; font-size: 0.9rem; }
+
+  .channels {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .channel {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color 0.15s ease;
+  }
+  .channel:hover { border-color: var(--accent); }
+  .channel .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+    background: #1e1e28;
+  }
+  .channel .meta strong { display: block; font-size: 0.95rem; }
+  .channel .meta span { color: var(--text-dim); font-size: 0.85rem; }
+
+  .legal-links { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 16px; }
+  .legal-links a { color: var(--accent); text-decoration: none; font-size: 0.95rem; }
+  .legal-links a:hover { text-decoration: underline; }
+
+  footer { padding: 40px 0 60px; text-align: center; color: var(--text-dim); font-size: 0.9rem; }
+  footer a { color: var(--text-dim); }
 </style>
 </head>
 <body>
-  <h1>FaitsInsolites</h1>
-  <p class="subtitle">Outil personnel d'automatisation de contenu</p>
 
-  <p>FaitsInsolites génère et publie automatiquement de courtes vidéos éducatives (faits insolites vérifiés) sur le compte TikTok de son propriétaire. Ce service est destiné à un usage personnel uniquement et n'est pas ouvert à des tiers.</p>
+  <header class="hero">
+    <div class="wrap">
+      <div class="logo">FI</div>
+      <h1>FaitsInsolites</h1>
+      <p class="tagline">Amazing, verified facts — told like short stories, published every day.</p>
+    </div>
+  </header>
 
-  <ul>
-    <li><a href="terms.html">Conditions d'utilisation</a></li>
-    <li><a href="privacy.html">Politique de confidentialité</a></li>
-  </ul>
+  <section>
+    <div class="wrap">
+      <h2>What is FaitsInsolites?</h2>
+      <p>
+        FaitsInsolites is an independent short-form video series that turns surprising,
+        fact-checked pieces of trivia — from science and history to nature and space —
+        into fast-paced narrated stories. Every episode is written to be verifiable and
+        accurate, with a spoken narration, animated captions, and a matching background,
+        published as a new short video every day across YouTube Shorts, Instagram Reels,
+        and TikTok.
+      </p>
+    </div>
+  </section>
 
-  <footer>Contact&nbsp;: cepischnaps@gmail.com</footer>
-</body> 
+  <section>
+    <div class="wrap">
+      <h2>How an episode is made</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="num">01</span>
+          <h3>Research the fact</h3>
+          <p>Each topic is checked for accuracy before it becomes a script.</p>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <h3>Write the story</h3>
+          <p>The fact is turned into a short narrative with a hook and a payoff.</p>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <h3>Narrate &amp; caption</h3>
+          <p>A voiceover and word-by-word animated captions bring it to life.</p>
+        </div>
+        <div class="step">
+          <span class="num">04</span>
+          <h3>Publish daily</h3>
+          <p>The finished video goes out on YouTube, Instagram, and TikTok.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Watch FaitsInsolites</h2>
+      <div class="channels">
+        <a class="channel" href="https://www.youtube.com/channel/UCxGviRGyGcblmCqBf8MLp6Q" target="_blank" rel="noopener">
+          <span class="icon">▶️</span>
+          <span class="meta"><strong>YouTube Shorts</strong><span>@FaitsInsolites</span></span>
+        </a>
+        <a class="channel" href="https://www.instagram.com/muhlsah/" target="_blank" rel="noopener">
+          <span class="icon">📸</span>
+          <span class="meta"><strong>Instagram Reels</strong><span>@muhlsah</span></span>
+        </a>
+        <a class="channel" href="https://www.tiktok.com/@muhl.0" target="_blank" rel="noopener">
+          <span class="icon">🎵</span>
+          <span class="meta"><strong>TikTok</strong><span>@muhl.0</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Legal</h2>
+      <p>FaitsInsolites is a personal content project, not a public-facing app or service for third parties.</p>
+      <div class="legal-links">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      Contact&nbsp;: <a href="mailto:cepischnaps@gmail.com">cepischnaps@gmail.com</a>
+    </div>
+  </footer>
+
+</body>
 </html>
